@@ -10,3 +10,12 @@ Assemble data from the database and store the object created in the cache.
 
 Do not need to flush this data object unless anything which is part of it is changed.
 
+user sessions (never use the database!)
+
+fully rendered blog articles
+
+activity streams
+
+user<->friend relationships
+
+http://www.lecloud.net/post/9246290032/scalability-for-dummies-part-3-cache
